@@ -1,0 +1,24 @@
+.highlight{
+    background-color: rgb(189, 58, 7);
+    font-weight: bold;
+    padding: 100px;
+    font-size: 20px;
+    text-align: center;
+    border: 2px solid black;
+    color: rgb(69, 22, 196);
+}
+.important{
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    border: 2px solid black;
+    padding: 10px;
+    margin: 20px;
+}
+image.type1{
+    float: right;
+}
+image.type2{
+    float: left;
+}
